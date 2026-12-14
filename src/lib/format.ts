@@ -91,7 +91,10 @@ export function formatForCopy(v: number, o: FormatOptions): string {
 /** Short label for tape ticks. */
 export function formatTick(v: number, locale: Locale): string {
   const a = Math.abs(v)
-  if (a !== 0 && (a >= 1e6 || a < 1e-3)) {
+  if (a >= 1e6 && a < 1e15) {
+    return new Intl.NumberFormat(locale, { notation: 'compact', maximumSignificantDigits: 4 }).format(v)
+  }
+  if (a !== 0 && (a >= 1e15 || a < 1e-3)) {
     return new Intl.NumberFormat(locale, { notation: 'scientific', maximumFractionDigits: 2 } as Intl.NumberFormatOptions)
       .format(v)
       .replace('E', 'e')
