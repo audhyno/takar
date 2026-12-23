@@ -891,6 +891,10 @@ h2 {
   max-width: 70ch;
 }
 
+.foot a {
+  color: inherit;
+}
+
 /* ---------- Segmented, settings ---------- */
 
 .seg {

@@ -333,6 +333,13 @@ export default function App() {
         <p className="muted">
           Pintasan: <kbd>Ctrl K</kbd> atau <kbd>/</kbd> cari, <kbd>Alt S</kbd> tukar satuan.
         </p>
+        <p className="muted">
+          Dibuat oleh{' '}
+          <a href="https://audhyno.vercel.app" target="_blank" rel="noopener">
+            Dude Audhyno Danarto
+          </a>
+          .
+        </p>
       </footer>
 
       <CommandSearch
